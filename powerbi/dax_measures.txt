@@ -1,0 +1,170 @@
+-- ============================================================================
+-- DAX Measures & Calculated Columns for Power BI Dashboard
+-- Project: Salary and Hiring Trends by Department
+-- Author: Aishwarya Parashar (ECE A)
+-- Table Name assumed: Employees (imported from dataset/cleaned_hr_data.csv)
+-- ============================================================================
+
+-- ----------------------------------------------------------------------------
+-- 1. CORE KPI MEASURES (Page 1 - HR Overview)
+-- ----------------------------------------------------------------------------
+
+Total Employees =
+COUNTROWS ( Employees )
+
+Total Payroll =
+SUM ( Employees[Salary] )
+
+Average Salary =
+AVERAGE ( Employees[Salary] )
+
+Median Salary =
+MEDIAN ( Employees[Salary] )
+
+Highest Salary =
+MAX ( Employees[Salary] )
+
+Lowest Salary =
+MIN ( Employees[Salary] )
+
+Total Departments =
+DISTINCTCOUNT ( Employees[Department] )
+
+Average Experience (Years) =
+AVERAGE ( Employees[Experience_Years] )
+
+-- ----------------------------------------------------------------------------
+-- 2. SALARY BENCHMARK & RANKING MEASURES (Page 2 - Salary Analysis)
+-- ----------------------------------------------------------------------------
+
+Overall Average Salary =
+CALCULATE (
+    AVERAGE ( Employees[Salary] ),
+    ALL ( Employees )
+)
+
+Salary Diff From Overall Avg =
+[Average Salary] - [Overall Average Salary]
+
+Salary % Diff From Overall Avg =
+DIVIDE (
+    [Salary Diff From Overall Avg],
+    [Overall Average Salary],
+    0
+)
+
+Employees Above Overall Avg =
+VAR _OverallAvg = [Overall Average Salary]
+RETURN
+    CALCULATE (
+        COUNTROWS ( Employees ),
+        FILTER ( Employees, Employees[Salary] > _OverallAvg )
+    )
+
+% Employees Above Avg =
+DIVIDE ( [Employees Above Overall Avg], [Total Employees], 0 )
+
+Department Salary Rank (Dense) =
+RANKX (
+    ALL ( Employees[Department] ),
+    [Average Salary],
+    ,
+    DESC,
+    DENSE
+)
+
+Employee Salary Rank (Dense) =
+RANKX (
+    ALLSELECTED ( Employees ),
+    CALCULATE ( SUM ( Employees[Salary] ) ),
+    ,
+    DESC,
+    DENSE
+)
+
+-- ----------------------------------------------------------------------------
+-- 3. HIRING TREND MEASURES (Page 3 - Hiring Trends)
+-- ----------------------------------------------------------------------------
+
+Monthly Hiring Count =
+COUNTROWS ( Employees )
+
+Full-Time Employees =
+CALCULATE (
+    COUNTROWS ( Employees ),
+    Employees[Employment_Status] = "Full-Time"
+)
+
+Full-Time Share % =
+DIVIDE ( [Full-Time Employees], [Total Employees], 0 )
+
+Previous Year Hires =
+CALCULATE (
+    [Total Employees],
+    SAMEPERIODLASTYEAR ( Dim_Date[Date] )
+)
+
+YoY Hiring Growth % =
+DIVIDE (
+    [Total Employees] - [Previous Year Hires],
+    [Previous Year Hires],
+    0
+)
+
+Cumulative Hires =
+CALCULATE (
+    [Total Employees],
+    FILTER (
+        ALLSELECTED ( Dim_Date[Date] ),
+        Dim_Date[Date] <= MAX ( Dim_Date[Date] )
+    )
+)
+
+-- ----------------------------------------------------------------------------
+-- 4. CALCULATED COLUMNS ON 'Employees' TABLE
+-- ----------------------------------------------------------------------------
+
+Salary Band =
+SWITCH (
+    TRUE (),
+    Employees[Salary] < 60000,  "Under $60K",
+    Employees[Salary] < 80000,  "$60K - $79.9K",
+    Employees[Salary] < 100000, "$80K - $99.9K",
+    Employees[Salary] < 120000, "$100K - $119.9K",
+    "$120K+"
+)
+
+Salary Band Sort =
+SWITCH (
+    TRUE (),
+    Employees[Salary] < 60000,  1,
+    Employees[Salary] < 80000,  2,
+    Employees[Salary] < 100000, 3,
+    Employees[Salary] < 120000, 4,
+    5
+)
+
+Education Sort Order =
+SWITCH (
+    Employees[Education_Level],
+    "High School", 1,
+    "Bachelor's",  2,
+    "Master's",    3,
+    "PhD",         4,
+    5
+)
+
+-- ----------------------------------------------------------------------------
+-- 5. DAX CALCULATED DATE TABLE ('Dim_Date')
+-- Create via Modeling -> New Table in Power BI Desktop
+-- ----------------------------------------------------------------------------
+
+Dim_Date =
+ADDCOLUMNS (
+    CALENDAR ( MIN ( Employees[Hire_Date] ), MAX ( Employees[Hire_Date] ) ),
+    "Year",       YEAR ( [Date] ),
+    "Quarter",    "Q" & FORMAT ( [Date], "Q" ),
+    "MonthNum",   MONTH ( [Date] ),
+    "MonthName",  FORMAT ( [Date], "MMM" ),
+    "YearMonth",  FORMAT ( [Date], "YYYY-MM" )
+)

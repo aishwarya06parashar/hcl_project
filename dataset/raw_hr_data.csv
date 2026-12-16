@@ -1,0 +1,438 @@
+Employee_ID,Employee_Name,Department,Job_Title,Education_Level,Salary,Hire_Date,Employment_Status,Experience_Years
+EMP1126,Pranav Rao,Engineering,Lab Manager,PhD,128500.0,2024-01-17,Full-Time,6.0
+EMP1189,Zoya Iyer,Student Services,Enrollment Coordinator,Bachelor's,47500.0,2020-04-05,Part-Time,9.0
+EMP1162,Deepak Mehta,Student Services,Admissions Counselor,Bachelor's,53500.0,2026-02-17,Part-Time,7.0
+EMP1246,Rhea Malhotra,Engineering,Associate Professor,Master's,109000.0,2024-07-21,Full-Time,5.0
+EMP1053,Siddharth Chauhan,Computer Science,Assistant Professor,PhD,110000.0,2023-01-09,Contract,3.0
+EMP1111,Aditi Mehta,Student Services,Career Advisor,Master's,87500.0,2021-10-04,Full-Time,11.0
+EMP1130,Kiran Bose,Student Services,Student Affairs Lead,Bachelor's,76000.0,2021-09-05,Full-Time,14.0
+EMP1302,Rhea Nair,Human Resources,HR Generalist,Bachelor's,93000.0,2019-08-03,Full-Time,17.0
+EMP1402,Gaurav Joshi,Academic Affairs,Registrar Officer,Bachelor's,57000.0,09-06-2025,Part-Time,8.0
+EMP1340,Nisha Kulkarni,student services,Admissions Counselor,High School,55500.0,2019-12-18,Full-Time,13.0
+EMP1021,Priya Iyer,Fin,Finance Manager,Master's,117000.0,2018-07-08,Full-Time,18.0
+EMP1020,Arjun Sinha,Computer Science,Associate Professor,Master's,112000.0,2025-09-29,Full-Time,4.0
+EMP1110,Farhan Patel,Human Resources,HR Manager,Master's,98500.0,2022-06-04,Full-Time,12.0
+EMP1005,Ananya Kapoor,Computer Science,Professor,Master's,146000.0,2024-07-05,Full-Time,3.0
+EMP1415,Rhea Patel,Computer Science,Professor,Master's,122500.0,2018-07-26,Full-Time,8.0
+EMP1389,Isha Verma,Computer Science,Associate Professor,Master's,114000.0,2026-11-01,Full-Time,5.0
+EMP1185,Jatin Kapoor,Computer Science,Lab Instructor,Master's,114000.0,2022-08-01,Full-Time,12.0
+EMP1161,Arjun Kulkarni,Human Resources,HR Specialist,Bachelor's,77000.0,2020-03-02,Full-Time,12.0
+EMP1078,Esha Malhotra,Student Services,Student Support Specialist,Bachelor's,70000.0,2022-04-17,Full-Time,13.0
+EMP1115,Yash Mehta,Engineering,Project Lead,Bachelor's,90500.0,2021/08/01,Contract,5.0
+EMP1325,Nisha Reddy,Finance,Budget Specialist,Master's,107000.0,2021-02-19,Full-Time,11.0
+EMP1381,Esha Iyer,Engineering,Associate Professor,PhD,126000.0,2026-05-10,Full-Time,1.0
+EMP1324,Meera Agarwal,Academic Affairs,Curriculum Specialist,Master's,104000.0,2025-09-28,Full-Time,10.0
+EMP1364,Vidya Kulkarni,Finance,Finance Manager,High School,74500.0,2022-04-05,Full-Time,5.0
+EMP1192,Ananya Singh,Engineering,Associate Professor,Bachelor's,110000.0,2022-07-23,Full-Time,13.0
+EMP1058,Harsh Rao,Finance,Budget Specialist,Bachelor's,91500.0,2023-09-17,Full-Time,10.0
+EMP1216,Meera Singh,Finance,Budget Specialist,PhD,114000.0,2020-04-05,Full-Time,7.0
+EMP1182,Siddharth Joshi,Engineering,Associate Professor,Master's,114500.0,2022-06-22,Full-Time,6.0
+EMP1118,Divya Malhotra,Human Resources,HR Generalist,High School,"63,500",2021-01-13,Contract,10.0
+EMP1234,Tanvi Mehta,Engineering,Project Lead,Master's,,2021-09-20,Contract,15.0
+EMP1160,Sneha Reddy,Student Services,Student Support Specialist,High School,48500.0,2022-09-18,Full-Time,5.0
+EMP1280,Harsh Desai,Computer Science,Professor,PhD,132000.0,2019-09-30,Full-Time,16.0
+EMP1104,Rohan Bose,Engineering,Research Engineer,Master's,124000.0,2022-08-18,Full-Time,14.0
+EMP1200,Vidya Tiwari,Human Resources,Compensation Analyst,Bachelor's,"80,000",2025-12-01,Full-Time,8.0
+EMP1150,Chirag Rao,Finance,Budget Specialist,PhD,114000.0,2022-08-15,Full-Time,5.0
+EMP1165,Vikram Gupta,Finance,Financial Analyst,Master's,101000.0,2022-01-29,Full-Time,5.0
+EMP1207,Aarav Menon,Academic Affairs,Academic Advisor,Master's,93000.0,2026-11-11,Full-Time,7.0
+EMP1348,Bhavna Saxena,Engineering,Lab Manager,Bachelor's,108000.0,2021-11-05,Full-Time,13.0
+EMP1397,Aarav Gupta,Finance,Payroll Coordinator,High School,75500.0,2022-12-14,Contract,4.0
+EMP1350,Deepak Mehta,Computer Science,Research Scientist,PhD,136000.0,2025-08-22,Full-Time,8.0
+EMP1261,Harsh Desai,Finance,Payroll Coordinator,Bachelor's,76500.0,2026-11-28,Full-Time,3.0
+EMP1338,Omkar Nair,Human Resources,HR Specialist,Bachelor's,76500.0,2021-02-25,Full-Time,7.0
+EMP1225,Esha Joshi,Finance,Senior Accountant,Master's,74000.0,2018/03/03,Part-Time,14.0
+EMP1321,Lakshmi Mehta,Academic Affairs,Director of Curriculum,Bachelor's,84500.0,2026-01-25,Full-Time,7.0
+EMP1173,Pranav Rao,Human Resources,HR Specialist,Bachelor's,77000.0,2024-03-21,Full-Time,9.0
+EMP1219,Meera Desai,Student Services,Student Affairs Lead,Bachelor's,79000.0,2021-08-07,Full-Time,13.0
+EMP1191,Rhea Sharma,Human Resources,Talent Acquisition Partner,High School,71500.0,2023-09-30,Full-Time,11.0
+EMP1198,Sanya Patel,Finance,Payroll Coordinator,Master's,102500.0,2024-10-05,Full-Time,10.0
+EMP1042,Farhan Verma,Human Resources,HR Specialist,Bachelor's,80000.0,2023-07-22,Full-Time,8.0
+EMP1314,Esha Bhat,Student Services,Student Affairs Lead,High School,54000.0,2022-08-18,Full-Time,8.0
+EMP1012,Lakshmi Nair,Human Resources,Talent Acquisition Partner,Bachelor's,87000.0,2019-12-12,Full-Time,16.0
+EMP1422,Meera Nair,Computer Science,Assistant Professor,PhD,108000,2028-07-01,Full-Time,6.0
+EMP1421,Aryan Verma,Engineering,Research Engineer,Master's,94000,2028-03-15,Full-Time,4.0
+EMP1393,Vidya Malhotra,Engineering,Associate Professor,Bachelor's,114500.0,2023-08-26,Full-Time,12.0
+EMP1260,Varun Iyer,Human Resources,Talent Acquisition Partner,Master's,109500.0,2019-02-21,Full-Time,17.0
+EMP1047,Arjun Patel,Human Resources,HR Specialist,High School,68500.0,2025-05-22,Full-Time,11.0
+EMP1002,Sanya Desai,Engineering,Research Engineer,PhD,152000.0,2025-07-14,Full-Time,3.0
+EMP1044,Rahul Agarwal,Human Resources,Compensation Analyst,,50500.0,2025-04-24,Part-Time,5.0
+EMP1121,Gaurav Menon,Academic Affairs,Curriculum Specialist,Master's,108500.0,2021-11-30,Full-Time,12.0
+EMP1021,Priya Iyer,Fin,Temp Specialist,Master's,61500,2018-07-08,Full-Time,18.0
+EMP1245,Isha Malhotra,Student Services,Student Support Specialist,Bachelor's,76500.0,2022-03-06,Full-Time,11.0
+EMP1181,Kavya Gupta,Human Resources,HR Manager,High School,53500.0,2025-09-22,Full-Time,2.0
+EMP1399,Varun Gupta,academic affairs,Curriculum Specialist,High School,69000.0,2026-02-28,Full-Time,8.0
+EMP1176,Manish Iyer,Computer Science,Professor,PhD,138000.0,2025-07-15,Full-Time,8.0
+EMP1135,Sameer Singh,Academic Affairs,Registrar Officer,Master's,97000.0,2021-09-25,Full-Time,12.0
+EMP1210,Rohan Reddy,Finance,Senior Accountant,Bachelor's,60000.0,2021-03-24,Part-Time,7.0
+EMP1007,Siddharth Sharma,Academic Affairs,Registrar Officer,Master's,66500.0,2022-08-21,Part-Time,4.0
+EMP1363,Esha Bose,Academic Affairs,Director of Curriculum,Bachelor's,79000.0,2022-08-24,Full-Time,12.0
+EMP1394,Sanya Menon,Engineering,Associate Professor,High School,95500.0,2018-05-07,Full-Time,13.0
+EMP1128,Priya Saxena,Student Services,Student Support Specialist,Master's,56000.0,2026-09-30,Part-Time,8.0
+EMP1059,Pranav Rao,Academic Affairs,Curriculum Specialist,Master's,103000.0,2022-07-18,Full-Time,12.0
+EMP1283,Kavya Bhat,Human Resources,Talent Acquisition Partner,Master's,62500.0,2025-04-24,Part-Time,6.0
+EMP1048,Manish Sharma,Student Services,Student Support Specialist,Master's,76500.0,2026-10-22,Full-Time,3.0
+EMP1238,Kiran Iyer,Computer Science,Associate Professor,Master's,112000.0,2024-02-12,Full-Time,2.0
+EMP1410,Sneha Bhat,Academic Affairs,Registrar Officer,Master's,102000.0,2020-07-10,Full-Time,12.0
+EMP1045,Harsh Gupta,Computer Science,Assistant Professor,Master's,120500.0,2024-08-30,Full-Time,12.0
+EMP1298,Chirag Verma,Academic Affairs,Director of Curriculum,Master's,96000.0,2024-09-16,Full-Time,2.0
+EMP1208,Vidya Saxena,Engineering,Senior Engineer,Bachelor's,102500.0,2019-12-03,Full-Time,7.0
+EMP1203,Gaurav Bose,Academic Affairs,Director of Curriculum,Bachelor's,85500.0,2023-07-01,Full-Time,8.0
+EMP1400,Arjun Kapoor,Computer Science,Research Scientist,PhD,126500.0,2026-10-26,Full-Time,8.0
+EMP1383,Rahul Sharma,Academic Affairs,Academic Advisor,Bachelor's,81000.0,2018-02-03,Full-Time,9.0
+EMP1221,Vikram Joshi,Student Services,Career Advisor,Master's,61000.0,2021-05-31,Part-Time,12.0
+EMP1425,Rohan Patel,Student Services,Admissions Counselor,Bachelor's,58000,2029-05-05,Contract,2.0
+EMP1193,Sakshi Reddy,Student Services,Admissions Counselor,Bachelor's,61500.0,2021-09-13,Contract,5.0
+EMP1169,Rohan Joshi,Student Services,Student Affairs Lead,High School,65000.0,2020-12-19,Full-Time,15.0
+EMP1137,Esha Sharma,Finance,Finance Manager,High School,56000.0,2025-03-25,Full-Time,1.0
+EMP1371,Harsh Singh,Computer Science,Professor,Master's,115500.0,2018-11-06,Full-Time,13.0
+EMP1327,Pranav Singh,Human Resources,HR Generalist,Bachelor's,85500.0,2019-02-15,Full-Time,8.0
+EMP1184,Sameer Singh,Human Resources,HR Generalist,Master's,87500.0,2023-10-26,Contract,12.0
+EMP1411,Yash Desai,Human Resources,Talent Acquisition Partner,Master's,91500.0,2024-06-04,Full-Time,6.0
+EMP1380,Deepak Singh,Finance,Budget Specialist,Bachelor's,90000.0,2019-03-01,Full-Time,8.0
+EMP1405,Sameer Mehta,Computer Science,Systems Lecturer,PhD,115000.0,2024-09-11,Full-Time,4.0
+EMP1063,Ananya Sinha,Academic Affairs,Program Coordinator,Master's,98500.0,2022-08-10,Full-Time,7.0
+EMP1258,Chirag Rao,Engineering,Lab Manager,PhD,120000.0,2023-09-08,Full-Time,3.0
+EMP1114,Nisha Saxena,Computer Science,Professor,Bachelor's,88000.0,2022-12-05,Contract,5.0
+EMP1177,Sameer Bose,Engineering,Research Engineer,Master's,108500.0,2022-07-21,Contract,10.0
+EMP1134,Zoya Patel,Academic Affairs,Academic Advisor,PhD,107000.0,2022-07-07,Full-Time,4.0
+EMP1026,Pooja Desai,Academic Affairs,Director of Curriculum,Master's,99500.0,2019-11-03,Full-Time,11.0
+EMP1151,Divya Mehta,Computer Science,Lab Instructor,Master's,117500.0,2022-07-27,Full-Time,12.0
+EMP1418,Tanvi Iyer,Finance,Senior Accountant,Bachelor's,60000.0,2023-11-16,Part-Time,9.0
+EMP1369,Nikhil Tiwari,Academic Affairs,Program Coordinator,Master's,95500.0,2021-03-02,Full-Time,10.0
+EMP1231,Deepak Bhat,Computer Science,Assistant Professor,Master's,108500.0,2022-08-27,Full-Time,9.0
+EMP1263,Arjun Bose,Engineering,Lab Manager,,90000.0,2024-10-21,Contract,7.0
+EMP1352,Akash Agarwal,Human Resources,HR Specialist,Master's,62500.0,2021-08-27,Part-Time,11.0
+EMP1069,Arjun Desai,Engineering,Lab Manager,Master's,117000.0,2022-11-15,Full-Time,10.0
+EMP1205,Divya Chauhan,Student Services,Student Support Specialist,Bachelor's,64000.0,2021-04-07,Full-Time,9.0
+EMP1385,Harsh Das,Human Resources,Compensation Analyst,Master's,62000.0,2022-08-23,Part-Time,5.0
+EMP1310,Esha Das,Student Services,Career Advisor,Bachelor's,71000.0,2022-07-20,Full-Time,6.0
+EMP1230,Divya Malhotra,Student Services,Admissions Counselor,Master's,81000.0,2025-12-07,Full-Time,10.0
+EMP1024,Chirag Singh,Student Services,Career Advisor,Bachelor's,64000.0,2025-12-16,Full-Time,6.0
+EMP1257,Yash Iyer,Student Services,Admissions Counselor,Master's,61500.0,2019-07-25,Part-Time,13.0
+EMP1090,Esha Nair,Computer Science,Systems Lecturer,Master's,115000.0,2019-01-10,Full-Time,8.0
+EMP1079,Rhea Patel,Engineering,Research Engineer,PhD,123500.0,2021-06-22,Contract,10.0
+EMP1092,Pooja Kapoor,Student Services,Admissions Counselor,Bachelor's,59000.0,2025-10-10,Full-Time,3.0
+EMP1259,Deepak Saxena,Computer Science,Research Scientist,Bachelor's,104000.0,2019-11-16,Full-Time,9.0
+EMP1322,Gaurav Sharma,Engineering,Research Engineer,Master's,111000.0,2023-09-03,Full-Time,9.0
+EMP1395,Omkar Bhat,Finance,Budget Specialist,Master's,115000.0,22-08-2021,Full-Time,14.0
+EMP1028,Priya Chauhan,Finance,Financial Analyst,PhD,108500.0,2026-09-13,Full-Time,5.0
+EMP1061,Akash Verma,Academic Affairs,Director of Curriculum,Bachelor's,78000.0,2020-05-02,Full-Time,6.0
+EMP1212,Rhea Patel,Human Resources,Talent Acquisition Partner,Bachelor's,81500.0,2023-08-05,Full-Time,9.0
+EMP1034,Tanvi Kapoor,Engineering,Senior Engineer,Bachelor's,105000.0,2022-01-01,Full-Time,8.0
+EMP1276,Omkar Rao,Computer Science,Associate Professor,PhD,128500.0,2024-01-31,Full-Time,11.0
+EMP1138,Bhavna Iyer,Finance,Finance Manager,Master's,99000.0,2022-09-18,Full-Time,6.0
+EMP1004,Sanya Singh,Computer Science,Professor,Bachelor's,152000.0,2024-12-13,Full-Time,5.0
+EMP1223,Nisha Desai,Finance,Financial Analyst,Master's,104000.0,2018-05-08,Full-Time,9.0
+EMP1146,Deepak Sharma,Computer Science,Associate Professor,Bachelor's,106500.0,2020/03/21,Full-Time,15.0
+EMP1343,Tanvi Gupta,Finance,Financial Analyst,Bachelor's,92500.0,2021-10-21,Full-Time,14.0
+EMP1318,Aditi Agarwal,Human Resources,HR Manager,Bachelor's,76000.0,2025-09-01,Full-Time,6.0
+EMP1271,Pranav Verma,Computer Science,Systems Lecturer,PhD,129500.0,2022-07-23,Full-Time,13.0
+EMP1349,Vidya Patel,Human Resources,HR Specialist,Bachelor's,87500.0,2021-08-08,Full-Time,15.0
+EMP1313,Divya Kulkarni,Human Resources,HR Generalist,Bachelor's,53500.0,2022-06-04,Part-Time,10.0
+EMP1043,Vidya Saxena,Finance,Senior Accountant,Master's,111000.0,2019-02-17,Full-Time,12.0
+EMP1309,Jatin Nair,Student Services,Student Affairs Lead,Bachelor's,76500.0,2021-05-18,Full-Time,12.0
+EMP1036,Zoya Bhat,Human Resources,Compensation Analyst,Master's,88000.0,2023-07-30,Full-Time,12.0
+EMP1304,Arjun Kulkarni,Academic Affairs,Academic Advisor,Bachelor's,84500.0,2018-07-27,Full-Time,11.0
+EMP1376,Rhea Tiwari,Human Resources,Talent Acquisition Partner,Bachelor's,79000.0,2026-09-10,Full-Time,10.0
+EMP1336,Kavya Rao,Engineering,Associate Professor,PhD,118500.0,2024-07-07,Contract,10.0
+EMP1023,Varun Patel,Academic Affairs,Curriculum Specialist,PhD,120500.0,2019-10-09,Full-Time,16.0
+EMP1247,Akash Bhat,ENGG,Engineering Lecturer,Master's,126500.0,2023-02-26,Full-Time,13.0
+EMP1240,Nikhil Desai,Computer Science,Professor,PhD,127000.0,2018-08-08,Contract,16.0
+EMP1367,Siddharth Iyer,Engineering,Lab Manager,Bachelor's,104000.0,2022-03-06,Full-Time,11.0
+EMP1086,Lakshmi Agarwal,Computer Science,Systems Lecturer,Bachelor's,112000.0,2018-07-09,Full-Time,13.0
+EMP1001,Ananya Tiwari,Finance,Budget Specialist,Master's,100000.0,2026-09-26,Full-Time,7.0
+EMP1163,Varun Bose,Finance,Financial Analyst,High School,71000.0,2026-08-14,Full-Time,7.0
+EMP1116,Manish Malhotra,Computer Science,Research Scientist,PhD,83500.0,2024-07-27,Part-Time,3.0
+EMP1195,Priya Iyer,Engineering,Engineering Lecturer,Bachelor's,94500.0,2022-04-08,Contract,8.0
+EMP1323,Harsh Desai,Computer Science,Associate Professor,Master's,82500.0,2020-03-24,Part-Time,14.0
+EMP1015,Harsh Bose,Human Resources,HR Specialist,Bachelor's,84000.0,2018-07-21,Full-Time,10.0
+EMP1255,Manish Iyer,Engineering,Project Lead,PhD,132000.0,2026-07-14,Full-Time,8.0
+EMP1312,Sakshi Sharma,Academic Affairs,Registrar Officer,PhD,112000.0,2025-09-03,Full-Time,5.0
+EMP1120,Rahul Verma,Student Services,Career Advisor,Bachelor's,52500.0,2024-10-19,Full-Time,2.0
+EMP1096,Rhea Saxena,Student Services,Career Advisor,High School,46500.0,2026-08-13,Full-Time,1.0
+EMP1095,Sneha Reddy,Academic Affairs,Director of Curriculum,PhD,121000.0,2019-03-10,Full-Time,14.0
+EMP1265,Rhea Iyer,Human Resources,Talent Acquisition Partner,Bachelor's,78500.0,2025-06-12,Full-Time,4.0
+EMP1003,Varun Verma,Academic Affairs,Curriculum Specialist,Master's,93500.0,2026-11-19,Full-Time,7.0
+EMP1166,Yash Tiwari,Engineering,Senior Engineer,PhD,138000.0,2025-09-17,Full-Time,10.0
+EMP1373,Siddharth Das,Student Services,Enrollment Coordinator,Master's,71000.0,2024-01-21,Contract,3.0
+EMP1077,Lakshmi Sharma,Finance,Senior Accountant,High School,56000.0,2026-08-21,Full-Time,2.0
+EMP1232,Chirag Chauhan,Academic Affairs,Academic Advisor,Master's,99500.0,2023-05-29,Full-Time,13.0
+EMP1388,Yash Agarwal,Finance,Budget Specialist,High School,72000.0,2021-04-27,Contract,15.0
+EMP1080,Bhavna Mehta,Academic Affairs,Director of Curriculum,Master's,94000.0,2026-07-11,Full-Time,1.0
+EMP1049,Aditi Patel,Student Services,Admissions Counselor,Bachelor's,58000.0,2026-01-21,Full-Time,2.0
+EMP1180,Nisha Chauhan,Academic Affairs,Registrar Officer,Bachelor's,78500.0,2022-03-13,Full-Time,7.0
+EMP1344,Aditi Tiwari,Computer Science,Systems Lecturer,Bachelor's,106000.0,2018-08-08,Full-Time,15.0
+EMP1420,Meera Nair,Academic Affairs,Curriculum Specialist,Bachelor's,89000.0,2022-05-19,Full-Time,8.0
+EMP1123,Rhea Kulkarni,Finance,Senior Accountant,Bachelor's,77500.0,2024-08-04,Full-Time,5.0
+EMP1011,Arjun Patel,Academic Affairs,Registrar Officer,Bachelor's,88000.0,2019-09-14,Full-Time,12.0
+EMP1179,Divya Menon,Engineering,Lab Manager,PhD,133500.0,2020-05-04,Full-Time,9.0
+EMP1303,Rahul Bhat,Academic Affair,Program Coordinator,Master's,105000.0,2024-10-26,Full-Time,12.0
+EMP1319,Harsh Nair,CS,Research Scientist,PhD,119500.0,2021-03-20,Full-Time,5.0
+EMP1032,Harsh Menon,Computer Science,Systems Lecturer,Master's,113000.0,2019-01-22,Full-Time,7.0
+EMP1027,Bhavna Kapoor,Human Resources,Talent Acquisition Partner,Bachelor's,68500.0,2018-08-30,Contract,9.0
+EMP1105,Akash Mehta,Engineering,Research Engineer,Bachelor's,90500.0,2024-05-13,,2.0
+EMP1094,Pranav Malhotra,Engineering,Research Engineer,Bachelor's,95000.0,2021-01-22,Full-Time,6.0
+EMP1339,Bhavna Kulkarni,Finance,Budget Specialist,Bachelor's,80500.0,2023-05-01,Full-Time,8.0
+EMP1172,Vikram Patel,Engineering,Engineering Lecturer,Master's,108500.0,2022-09-04,Contract,9.0
+EMP1353,Siddharth Bose,Engineering,Project Lead,Bachelor's,73000.0,2023-04-30,Part-Time,6.0
+EMP1361,Akash Joshi,Finance,Payroll Coordinator,Master's,"$110,500",2018-12-06,Full-Time,8.0
+EMP1329,Manish Chauhan,Student Services,Student Affairs Lead,Bachelor's,84500.0,2022-08-27,Full-Time,12.0
+EMP1199,Kiran Patel,Engineering,Senior Engineer,Master's,132000.0,2022-09-16,Full-Time,14.0
+EMP1062,Sakshi Joshi,Student Services,Student Affairs Lead,Bachelor's,63500.0,2023-02-15,Full-Time,7.0
+EMP1317,Chirag Agarwal,Engineering,Engineering Lecturer,PhD,92000.0,2020-10-28,Part-Time,11.0
+EMP1009,Pranav Sharma,Finance,Finance Manager,Bachelor's,67000.0,2020-01-07,Part-Time,15.0
+EMP1330,Sameer Sharma,Computer Science,Professor,Master's,125500.0,2021-05-18,Full-Time,13.0
+EMP1107,Manish Iyer,Computer Science,Assistant Professor,PhD,122500.0,2023-02-14,Full-Time,5.0
+EMP1025,Vikram Sharma,Engineering,Senior Engineer,Master's,118000.0,2023-09-04,Full-Time,11.0
+EMP1237,Gaurav Gupta,Computer Science,Associate Professor,Bachelor's,107000.0,2019-07-22,Full-Time,14.0
+EMP1291,Kavya Das,Human Resources,Talent Acquisition Partner,Bachelor's,49000.0,2024-07-11,Part-Time,4.0
+EMP1370,Zoya Iyer,Human Resources,HR Manager,Master's,75500.0,2025-03-11,Full-Time,1.0
+EMP1178,Siddharth Verma,Finance,Payroll Coordinator,Bachelor's,84500.0,2019-03-12,Full-Time,13.0
+EMP1375,Vikram Chauhan,Student Services,Admissions Counselor,Bachelor's,76500.0,2018-08-05,Full-Time,13.0
+EMP1041,Rohan Gupta,Student Services,Admissions Counselor,Bachelor's,35500.0,2025-11-25,Part-Time,1.0
+EMP1220,Zoya Patel,Human Resources,HR Generalist,Master's,96000.0,2020-07-21,Contract,15.0
+EMP1183,Chirag Rao,Engineering,Research Engineer,Master's,116000.0,2022-04-04,Full-Time,9.0
+EMP1084,Gaurav Iyer,Academic Affairs,Registrar Officer,Master's,94500.0,2026-08-08,Full-Time,8.0
+EMP1241,Sameer Tiwari,Human Resources,Talent Acquisition Partner,PhD,102500.0,2022-08-29,Full-Time,9.0
+EMP1168,Yash Tiwari,Finance,Budget Specialist,Bachelor's,83500.0,2022-02-21,Full-Time,4.0
+EMP1073,Kiran Sinha,Student Services,Admissions Counselor,Master's,79500.0,2021-02-09,Full-Time,8.0
+EMP1382,Arjun Rao,Academic Affairs,Curriculum Specialist,PhD,104500.0,13-08-2026,Full-Time,2.0
+EMP1156,Aditi Gupta,Finance,Finance Manager,Bachelor's,99500.0,2025-05-28,Full-Time,10.0
+EMP1136,Siddharth Nair,Computer Science,Systems Lecturer,PhD,128000.0,2019-08-09,Full-Time,7.0
+EMP1227,Vidya Kapoor,Engineering,Associate Professor,Bachelor's,100500.0,2024-01-07,Full-Time,5.0
+EMP1275,Chirag Kulkarni,Academic Affairs,Curriculum Specialist,Master's,88000.0,2025-06-05,Full-Time,7.0
+EMP1022,Zoya Patel,Student Services,Enrollment Coordinator,Master's,92500.0,2021-09-11,Full-Time,12.0
+EMP1239,Isha Joshi,Engineering,Associate Professor,Master's,115500.0,2023-01-26,Full-Time,9.0
+EMP1153,Jatin Rao,Engineering,Engineering Lecturer,Bachelor's,106000.0,2024-06-12,Full-Time,11.0
+EMP1016,Isha Reddy,Human Resources,HR Specialist,Bachelor's,72000.0,2023-06-19,Contract,9.0
+EMP1139,Divya Malhotra,Academic Affairs,Registrar Officer,Bachelor's,96500.0,2020-09-14,Full-Time,16.0
+EMP1014,Vidya Reddy,Engineering,Senior Engineer,Master's,146000.0,2025-09-15,Full-Time,8.0
+EMP1012,Lakshmi Nair,Human Resources,Talent Acquisition Partner,Bachelor's,87000.0,2019-12-12,Full-Time,16.0
+EMP1197,Akash Nair,Computer Science,Systems Lecturer,Master's,111000.0,2024-02-25,,3.0
+EMP1057,Pranav Joshi,Human Resources,HR Generalist,Bachelor's,83500.0,2020-08-20,Full-Time,12.0
+EMP1091,Ananya Sharma,Computer Science,Lab Instructor,Bachelor's,90000.0,2021-08-01,Full-Time,7.0
+EMP1295,Priya Reddy,Student Services,Career Advisor,Bachelor's,56500.0,2026-11-25,Full-Time,0.0
+EMP1308,Meera Patel,Finance,Senior Accountant,Bachelor's,65500.0,2025-11-11,Part-Time,10.0
+EMP1355,Lakshmi Reddy,Engineering,Project Lead,PhD,121500.0,2021-04-22,Full-Time,9.0
+EMP1429,Deepak Sharma,Computer Science,Lab Instructor,Bachelor's,9500000,2021-08-25,Full-Time,5.0
+EMP1368,Deepak Iyer,Human Resources,HR Specialist,Master's,87500.0,2026-02-20,Full-Time,0.0
+EMP1013,Manish Iyer,Student Services,Student Support Specialist,Master's,87000.0,2021-02-22,Full-Time,9.0
+EMP1307,Arjun Gupta,Human Resources,HR Manager,Master's,92500.0,2025-10-08,Full-Time,6.0
+EMP1366,Deepak Iyer,engineering,Senior Engineer,Master's,111000.0,2022-08-05,Full-Time,5.0
+EMP1132,Pranav Iyer,Computer Science,Systems Lecturer,Bachelor's,67500.0,2021-10-07,Part-Time,12.0
+EMP1033,Sneha Verma,Human Resources,HR Generalist,Bachelor's,85500.0,2023-10-22,Full-Time,11.0
+EMP1356,Kavya Das,Human Resources,HR Generalist,Bachelor's,84000.0,2021-10-01,Full-Time,11.0
+EMP1072,Vidya Iyer,Academic Affairs,Director of Curriculum,PhD,111500.0,2024-07-21,Full-Time,8.0
+EMP1099,Sameer Reddy,Academic Affairs,Registrar Officer,Master's,92500.0,2022-07-18,Contract,14.0
+EMP1243,Aarav Gupta,Computer Science,Lab Instructor,Bachelor's,98000.0,2019-07-30,Full-Time,7.0
+EMP1215,Rohan Agarwal,Finance,Finance Manager,Master's,106000.0,2019-07-17,Full-Time,14.0
+EMP1284,Omkar Desai,Student Services,Student Support Specialist,Bachelor's,68000.0,2022-08-29,Contract,9.0
+EMP1256,Isha Verma,Engineering,Research Engineer,Master's,122500.0,2022-08-18,Full-Time,8.0
+EMP1109,Vikram Rao,Human Resources,HR Generalist,Master's,"$85,000",2023-03-04,Full-Time,3.0
+EMP1274,Akash Chauhan,Engineering,Engineering Lecturer,PhD,141500.0,2020-08-14,Full-Time,11.0
+EMP1357,Manish Tiwari,Computer Science,Professor,Bachelor's,99000.0,2024-08-08,Contract,12.0
+EMP1278,Sanya Sharma,Student Services,Career Advisor,Bachelor's,56500.0,2018-07-04,Part-Time,17.0
+EMP1332,Gaurav Iyer,Student Services,Career Advisor,Bachelor's,79500.0,2018-12-31,Full-Time,18.0
+EMP1093,Omkar Joshi,Human Resources,HR Manager,Bachelor's,56000.0,2021-09-30,Part-Time,6.0
+EMP1211,Rhea Rao,Human Resources,Compensation Analyst,High School,66500.0,2021-04-26,Full-Time,9.0
+EMP1038,Jatin Chauhan,Engineering,Senior Engineer,Master's,118500.0,2026-11-26,Full-Time,5.0
+EMP1296,Nisha Menon,Finance,Budget Specialist,Bachelor's,81000.0,2020-10-12,Full-Time,7.0
+EMP1112,Deepak Verma,Engineering,Research Engineer,Master's,82000.0,2025-05-17,Part-Time,6.0
+EMP1054,Pranav Nair,Academic Affairs,Director of Curriculum,Bachelor's,89000.0,2020-12-19,Full-Time,11.0
+EMP1289,Isha Bose,Academic Affairs,Academic Advisor,Master's,102500.0,2023-08-20,Full-Time,11.0
+EMP1117,Rhea Singh,Computer Science,Systems Lecturer,PhD,132500.0,2024-09-11,Full-Time,11.0
+EMP1379,Sneha Iyer,Academic Affairs,Academic Advisor,Master's,93000.0,2025-08-24,Full-Time,
+EMP1360,Pranav Mehta,Engineering,Engineering Lecturer,Bachelor's,121500.0,2022-04-05,Full-Time,13.0
+EMP1426,Sanya Gupta,Finance,Payroll Coordinator,Bachelor's,-48000,2023-06-12,Full-Time,4.0
+EMP1088,Kavya Gupta,Computer Science,Assistant Professor,PhD,128000.0,01-07-2023,Full-Time,6.0
+EMP1217,Priya Joshi,Academic Affairs,Program Coordinator,High School,83500.0,2019-11-23,Full-Time,17.0
+EMP1333,Akash Kapoor,Engineering,Associate Professor,Master's,117500.0,2022-07-26,Full-Time,6.0
+EMP1252,Nikhil Agarwal,Academic Affairs,Curriculum Specialist,Master's,68000.0,2026-07-04,Part-Time,8.0
+EMP1075,Nisha Saxena,Student Services,Career Advisor,High School,63500.0,2018-02-24,Full-Time,18.0
+EMP1424,Nisha Kapoor,Human Resources,HR Generalist,Master's,76000,2029-01-10,Full-Time,5.0
+EMP1292,Jatin Tiwari,Computer Science,Assistant Professor,Master's,101000.0,2023-04-29,Contract,4.0
+EMP1408,Sanya Kulkarni,Engineering,Senior Engineer,PhD,127500.0,2022-08-15,Full-Time,8.0
+EMP1108,Farhan Rao,Student Services,Enrollment Coordinator,Master's,64000.0,2026-08-19,Contract,0.0
+EMP1286,Ananya Agarwal,Computer Science,Lab Instructor,Master's,108000.0,2024-10-28,Full-Time,9.0
+EMP1294,Kiran Sinha,Student Services,Student Affairs Lead,Bachelor's,70500.0,2020-10-22,Full-Time,11.0
+EMP1419,Nikhil Chauhan,Finance,Financial Analyst,Bachelor's,72500.0,2025-10-29,Contract,1.0
+EMP1167,Pranav Desai,Student Services,Enrollment Coordinator,Master's,83000.0,2023-11-04,Full-Time,5.0
+EMP1158,Yash Desai,Human Resources,HR Specialist,Master's,98500.0,2019-10-16,Full-Time,12.0
+EMP1144,Nikhil Joshi,Human Resources,HR Generalist,High School,77500.0,2020-11-24,Full-Time,13.0
+EMP1281,Lakshmi Gupta,Computer Science,Assistant Professor,,122000.0,2018-09-02,Contract,9.0
+EMP1244,Vikram Sinha,Engineering,Project Lead,Master's,85500.0,2022-04-13,Part-Time,13.0
+EMP1101,Farhan Mehta,Computer Science,Systems Lecturer,PhD,132000.0,2022-09-26,Full-Time,11.0
+EMP1206,Aditi Joshi,hr,Compensation Analyst,Master's,102500.0,2022-07-02,Full-Time,11.0
+EMP1068,Jatin Menon,Academic Affairs,Curriculum Specialist,Master's,97500.0,2025-07-14,Full-Time,11.0
+EMP1297,Vidya Bhat,Engineering,Research Engineer,Master's,117500.0,2023-11-05,Full-Time,7.0
+EMP1346,Manish Chauhan,Engineering,Engineering Lecturer,High School,82500.0,2020-10-31,Contract,7.0
+EMP1427,Vikram Rao,Engineering,Senior Engineer,Master's,-65000,2022-09-18,Full-Time,7.0
+EMP1406,Isha Sharma,  human resources  ,Compensation Analyst,High School,69000.0,2026-09-09,Full-Time,10.0
+EMP1186,Omkar Sinha,Engineering,Engineering Lecturer,PhD,93000.0,2026-10-04,Part-Time,9.0
+EMP1345,Manish Singh,Academic Affairs,Program Coordinator,Bachelor's,81000.0,2025-08-19,Full-Time,9.0
+EMP1254,Aditi Chauhan,Human Resources,Compensation Analyst,Master's,93500.0,2021-06-26,Full-Time,5.0
+EMP1006,Sneha Patel,Academic Affairs,Curriculum Specialist,Master's,97000.0,2021-09-20,Full-Time,6.0
+EMP1404,Omkar Joshi,Computer Science,Associate Professor,Master's,119000.0,2021-01-19,Full-Time,11.0
+EMP1070,Priya Sharma,Computer Science,Professor,High School,81000.0,2022-05-05,Contract,10.0
+EMP1131,Rhea Tiwari,Computer Science,Assistant Professor,PhD,129500.0,2019-07-13,Full-Time,11.0
+EMP1300,Isha Verma,Computer Science,Systems Lecturer,Master's,106500.0,2023-07-04,Full-Time,10.0
+EMP1409,Rhea Joshi,Academic Affairs,Program Coordinator,PhD,99000.0,2022-09-28,Full-Time,4.0
+EMP1071,Kiran Iyer,Academic Affairs,Program Coordinator,PhD,104000.0,2022-09-20,Full-Time,11.0
+EMP1326,Vikram Patel,academic affairs,Registrar Officer,PhD,100000.0,2025-10-05,Full-Time,1.0
+EMP1011,Arjun Patel,Academic Affairs,Registrar Officer,Bachelor's,88000.0,2019-09-14,Full-Time,12.0
+EMP1081,Ananya Verma,Computer Science,Research Scientist,Master's,122000.0,2021-07-01,Full-Time,14.0
+EMP1407,Aditi Sharma,Academic Affairs,Curriculum Specialist,Master's,86500.0,2021-09-14,Full-Time,6.0
+EMP1270,Sameer Iyer,Student Services,Student Support Specialist,Master's,70000.0,2021-05-22,Full-Time,5.0
+EMP1384,Rhea Sharma,Engineering,Research Engineer,Bachelor's,99500.0,2025-12-11,Full-Time,
+EMP1351,Pranav Menon,Human Resources,HR Manager,Bachelor's,,2018-04-09,Full-Time,13.0
+EMP1315,Meera Kapoor,Human Resources,Talent Acquisition Partner,Bachelor's,60000.0,2024-06-16,Part-Time,9.0
+EMP1089,Omkar Tiwari,Academic Affairs,Program Coordinator,Bachelor's,82500.0,2022-09-08,Full-Time,7.0
+EMP1170,Divya Bose,Student Services,Student Affairs Lead,Bachelor's,72000.0,2019-01-05,Full-Time,9.0
+EMP1029,Sneha Sharma,Computer Science,Associate Professor,PhD,145000.0,2023-08-26,Full-Time,13.0
+EMP1122,Jatin Kulkarni,  human resources  ,HR Generalist,Master's,89000.0,2026-06-06,Full-Time,7.0
+EMP1143,Pranav Iyer,Finance,Senior Accountant,Master's,91500.0,2022-04-23,Full-Time,5.0
+EMP1372,Harsh Patel,Computer Science,Systems Lecturer,PhD,130000.0,2024-02-02,Full-Time,4.0
+EMP1074,Aditi Sinha,Student Services,Career Advisor,Bachelor's,53000.0,2022-09-20,Contract,4.0
+EMP1013,Manish Iyer,Student Services,Student Support Specialist,Master's,87000.0,2021-02-22,Full-Time,9.0
+EMP1046,Vikram Das,Engineering,Research Engineer,PhD,132000.0,2026-02-08,Full-Time,9.0
+EMP1076,Rhea Bose,Student Services,Enrollment Coordinator,Master's,60000.0,2018-04-04,Part-Time,14.0
+EMP1359,Harsh Bose,Student Services,Enrollment Coordinator,Master's,79500.0,2024-09-08,Full-Time,8.0
+EMP1175,Vidya Joshi,Computer Science,Lab Instructor,Bachelor's,98000.0,2018-12-19,Full-Time,8.0
+EMP1187,Bhavna Kulkarni,Engineering,Associate Professor,PhD,120000.0,2023-05-19,Full-Time,5.0
+EMP1301,Isha Iyer,Academic Affairs,Director of Curriculum,Bachelor's,98000.0,2018-08-01,Full-Time,14.0
+EMP1154,Divya Tiwari,Engineering,Associate Professor,PhD,118000.0,2023-08-31,Contract,3.0
+EMP1019,Harsh Bhat,Computer Science,Research Scientist,Master's,107000.0,2024-09-21,Full-Time,5.0
+EMP1337,Zoya Kulkarni,Finance,Senior Accountant,Bachelor's,92500.0,2019-06-10,Full-Time,14.0
+EMP1342,Vikram Joshi,Engineering,Project Lead,Master's,109500.0,2018-11-12,Contract,14.0
+EMP1293,Aditi Saxena,Engineering,Project Lead,PhD,131500.0,2023-12-24,Full-Time,5.0
+EMP1082,Yash Malhotra,Engineering,Lab Manager,PhD,123000.0,2021-11-10,Full-Time,10.0
+EMP1341,Nisha Sinha,Computer Science,Professor,Bachelor's,100500.0,2022-06-30,Full-Time,8.0
+EMP1052,Rhea Joshi,Computer Science,Assistant Professor,Bachelor's,101500.0,2024-08-03,Full-Time,11.0
+EMP1148,Vikram Tiwari,Computer Science,Assistant Professor,Master's,118500.0,2025-09-04,Full-Time,10.0
+EMP1194,Sameer Kulkarni,Computer Science,Professor,Bachelor's,106500.0,2021-09-07,Full-Time,14.0
+EMP1305,Divya Joshi,Finance,Finance Manager,Master's,104500.0,2019/05/24,Full-Time,15.0
+EMP1264,Bhavna Agarwal,Finance,Senior Accountant,Bachelor's,"$79,000",2022-04-20,Full-Time,8.0
+EMP1272,Lakshmi Tiwari,FINANCE,Budget Specialist,Master's,,2026-02-11,Part-Time,4.0
+EMP1133,Rohan Saxena,Computer Science,Assistant Professor,Master's,110500.0,2024-08-14,Full-Time,2.0
+EMP1022,Zoya Patel,Student Services,Associate Analyst,Master's,74500,2021-09-11,Full-Time,12.0
+EMP1067,Farhan Nair,Academic Affairs,Director of Curriculum,Master's,100000.0,2025-01-20,Full-Time,
+EMP1253,Sameer Rao,Student Services,Career Advisor,PhD,94500.0,2019-08-03,Full-Time,8.0
+EMP1288,Zoya Sharma,Finance,Senior Accountant,Bachelor's,99000.0,2018-06-26,Full-Time,14.0
+EMP1147,Isha Singh,Computer Science,Research Scientist,Bachelor's,85000.0,2020-10-12,Full-Time,6.0
+EMP1145,Sneha Menon,Finance,Finance Manager,Master's,102000.0,2020-08-15,Full-Time,11.0
+EMP1051,Zoya Saxena,Engineering,Senior Engineer,Bachelor's,75500.0,2026-09-26,Part-Time,9.0
+EMP1248,Esha Rao,Student Services,Student Affairs Lead,Bachelor's,64500.0,2024-12-16,Full-Time,5.0
+EMP1113,Isha Nair,Computer Science,Assistant Professor,PhD,128000.0,2023-07-30,Full-Time,7.0
+EMP1209,Nisha Saxena,Human Resources,HR Specialist,Master's,66000.0,2024-07-25,Part-Time,12.0
+EMP1233,Aarav Singh,Computer Science,Professor,Master's,107500.0,2024-04-07,Contract,12.0
+EMP1103,Tanvi Saxena,Computer Science,Assistant Professor,PhD,127000.0,2026-06-07,Full-Time,8.0
+EMP1378,Jatin Sinha,Human Resources,Compensation Analyst,Bachelor's,76500.0,2022-01-26,Full-Time,7.0
+EMP1030,Tanvi Iyer,Engineering,Research Engineer,Master's,104500.0,2025-07-17,Full-Time,3.0
+EMP1386,Harsh Bose,Computer Science,Research Scientist,Bachelor's,108500.0,2020-08-01,Full-Time,12.0
+EMP1023,Varun Patel,Academic Affairs,Coordinator,PhD,83500,2019-10-09,Full-Time,16.0
+EMP1201,Chirag Sinha,Engineering,Research Engineer,Master's,113500.0,2019-06-20,Contract,13.0
+EMP1226,Vidya Reddy,Computer Science,Assistant Professor,Master's,117000.0,2023-12-28,Full-Time,8.0
+EMP1100,Aarav Singh,Finance,Budget Specialist,Bachelor's,53000.0,2022-09-15,Part-Time,5.0
+EMP1403,Isha Gupta,Finance,Payroll Coordinator,Master's,72500.0,2025-08-03,Contract,2.0
+EMP1106,Yash Mehta,Academic Affairs,Academic Advisor,PhD,112500.0,2020-03-15,Full-Time,11.0
+EMP1097,Ananya Menon,Finance,Financial Analyst,Bachelor's,76500.0,2023-05-20,Full-Time,6.0
+EMP1335,Sameer Nair,computer science ,Professor,Bachelor's,95500.0,2025-06-18,Full-Time,7.0
+EMP1428,Divya Menon,Academic Affairs,Academic Advisor,Master's,0,2024-02-14,Full-Time,3.0
+EMP1037,Sanya Kulkarni,Human Resources,Talent Acquisition Partner,Bachelor's,82000.0,2022-04-08,Full-Time,7.0
+EMP1098,Rahul Mehta,Human Resources,HR Specialist,Bachelor's,58000.0,2021-08-06,Part-Time,11.0
+EMP1159,Priya Sinha,Human Resources,HR Manager,Bachelor's,83000.0,2019-09-13,Full-Time,9.0
+EMP1015,Harsh Bose,Human Resources,HR Specialist,Bachelor's,84000.0,2018-07-21,Full-Time,10.0
+EMP1401,Jatin Iyer,Finance,Payroll Coordinator,Master's,96500.0,2023-01-04,Full-Time,8.0
+EMP1387,Aditi Patel,Finance,Budget Specialist,Master's,94500.0,2023-07-11,Full-Time,3.0
+EMP1222,Nisha Mehta,Human Resources,HR Generalist,Bachelor's,80500.0,2021-05-17,Full-Time,6.0
+EMP1008,Bhavna Joshi,Finance,Payroll Coordinator,Master's,105000.0,2024-08-03,Full-Time,8.0
+EMP1085,Farhan Tiwari,Computer Science,Associate Professor,Bachelor's,107000.0,2026-07-18,Full-Time,10.0
+EMP1416,Chirag Rao,Engineering,Associate Professor,Master's,121000.0,2021-10-23,Full-Time,10.0
+EMP1250,Aditi Tiwari,Engineering,Senior Engineer,High School,85000.0,2020-06-13,Full-Time,10.0
+EMP1390,Nisha Joshi,Computer Science,Associate Professor,PhD,128500.0,2019-05-11,Full-Time,7.0
+EMP1060,Sakshi Gupta,FINANCE,Finance Manager,Bachelor's,63500.0,2021-10-12,Part-Time,10.0
+EMP1365,Divya Mehta,Student Services,Enrollment Coordinator,Bachelor's,71000.0,2021-08-24,Full-Time,9.0
+EMP1316,Siddharth Iyer,Human Resources,HR Specialist,Bachelor's,80000.0,2020-08-06,Full-Time,8.0
+EMP1306,Vidya Singh,Student Services,Career Advisor,Master's,82500.0,2024-07-22,Full-Time,10.0
+EMP1334,Sneha Singh,Human Resources,Compensation Analyst,Bachelor's,81000.0,2018-09-12,Full-Time,12.0
+EMP1358,Aarav Bhat,Engineering,Lab Manager,PhD,137000.0,2022-09-07,Full-Time,
+EMP1202,Varun Malhotra,Engineering,Associate Professor,PhD,92500.0,2021-09-07,Part-Time,8.0
+EMP1124,Aarav Saxena,Academic Affairs,Academic Advisor,PhD,104500.0,2024-02-25,Full-Time,5.0
+EMP1423,Kabir Joshi,Finance,Financial Analyst,Bachelor's,72000,2028-11-20,Full-Time,3.0
+EMP1287,Manish Rao,Academic Affairs,Academic Advisor,Master's,100000.0,2022-09-29,Full-Time,8.0
+EMP1127,Yash Das,Finance,Financial Analyst,Master's,96500.0,2023-07-30,Full-Time,7.0
+EMP1236,Isha Chauhan,Academic Affairs,Program Coordinator,Master's,88500.0,2024-02-10,Contract,11.0
+EMP1056,Priya Gupta,Fin,Financial Analyst,Bachelor's,95500.0,2019-03-30,Full-Time,10.0
+EMP1196,Sneha Iyer,Computer Science,Assistant Professor,Master's,77000.0,2020-11-19,Part-Time,15.0
+EMP1285,Kavya Nair,Finance,Financial Analyst,Master's,110000.0,2020-09-03,Full-Time,15.0
+EMP1141,Vidya Kulkarni,Student Services,Student Affairs Lead,Master's,86500.0,2020-08-31,Full-Time,16.0
+EMP1412,Tanvi Sinha,Computer Science,Research Scientist,Master's,119500.0,2023-07-14,Full-Time,11.0
+EMP1273,Sameer Singh,Engineering,Senior Engineer,PhD,137500.0,2026-01-06,Full-Time,10.0
+EMP1010,Gaurav Joshi,Human Resources,Compensation Analyst,Master's,87500.0,2022-10-10,Full-Time,5.0
+EMP1171,Jatin Menon,Finance,Payroll Coordinator,Bachelor's,64500.0,2023-10-20,Part-Time,9.0
+EMP1204,Akash Saxena,Computer Science,Systems Lecturer,Master's,99500.0,2018-09-17,Contract,10.0
+EMP1149,Bhavna Sinha,Computer Science,Associate Professor,Master's,104000.0,2023-09-13,Contract,13.0
+EMP1269,Meera Joshi,Computer Science,Systems Lecturer,PhD,132000.0,2019-10-11,Full-Time,14.0
+EMP1249,Arjun Malhotra,Finance,Payroll Coordinator,,86500.0,2026-04-06,Full-Time,2.0
+EMP1188,Chirag Chauhan,Student Services,Admissions Counselor,Bachelor's,43500.0,2024-03-23,Part-Time,3.0
+EMP1374,Tanvi Reddy,Finance,Financial Analyst,Master's,100000.0,2023-03-01,Full-Time,3.0
+EMP1142,Gaurav Sharma,Human Resources,HR Generalist,Master's,93500.0,2018-01-29,Full-Time,14.0
+EMP1267,Aarav Patel,Human Resources,HR Specialist,Master's,90000.0,2024-10-04,Full-Time,8.0
+EMP1398,Gaurav Kapoor,Human Resources,HR Manager,Bachelor's,77500.0,2023-11-16,Full-Time,7.0
+EMP1218,Chirag Mehta,Human Resources,Talent Acquisition Partner,Bachelor's,84000.0,2020-11-29,Full-Time,11.0
+EMP1282,Akash Singh,Engineering,Associate Professor,High School,89500.0,2026-04-12,Full-Time,2.0
+EMP1119,Lakshmi Gupta,Human Resources,HR Generalist,Master's,83000.0,2024-07-13,Full-Time,5.0
+EMP1331,Vidya Gupta,Computer Science,Associate Professor,Master's,125500.0,2018-08-28,Full-Time,13.0
+EMP1362,Siddharth Patel,Student Services,Student Affairs Lead,Bachelor's,74000.0,2023-04-08,Full-Time,5.0
+EMP1018,Omkar Saxena,Engineering,Senior Engineer,Master's,146000.0,2018-10-01,Full-Time,17.0
+EMP1266,Pooja Rao,Student Service,Career Advisor,Master's,96000.0,2022-09-17,Full-Time,14.0
+EMP1050,Esha Desai,Computer Science,Lab Instructor,PhD,118500.0,2018-01-05,Full-Time,8.0
+EMP1377,Sakshi Bose,Student Services,Student Affairs Lead,High School,67500.0,2019-02-12,Full-Time,13.0
+EMP1031,Zoya Chauhan,Academic Affairs,Director of Curriculum,Bachelor's,84500.0,2019-10-04,Full-Time,10.0
+EMP1039,Manish Malhotra,Academic Affairs,Program Coordinator,Master's,84000.0,2024-05-21,Full-Time,3.0
+EMP1125,Gaurav Iyer,Human Resources,HR Manager,Bachelor's,80000.0,2024-12-29,Full-Time,8.0
+EMP1347,Sakshi Joshi,Engineering,Lab Manager,PhD,89500.0,2019-09-24,Part-Time,9.0
+EMP1129,Arjun Kapoor,Finance,Payroll Coordinator,Master's,108000.0,2021-08-08,Full-Time,8.0
+EMP1155,Sneha Kulkarni,Student Services,Student Affairs Lead,High School,52500.0,2024-08-18,Full-Time,2.0
+EMP1214,Divya Saxena,Engineering,Associate Professor,PhD,,2025-07-17,Full-Time,6.0
+EMP1224,Deepak Menon,CS,Associate Professor,Bachelor's,95000.0,2018-10-04,Full-Time,9.0
+EMP1391,Sanya Reddy,Academic Affairs,Program Coordinator,Master's,99500.0,2025-07-19,Full-Time,7.0
+EMP1083,Divya Das,Human Resources,HR Specialist,Bachelor's,80000.0,2019-10-10,Full-Time,7.0
+EMP1102,Varun Kulkarni,Academic Affairs,Program Coordinator,Master's,67500.0,2023-02-22,Part-Time,12.0
+EMP1066,Chirag Nair,Computer Science,Systems Lecturer,Bachelor's,96000.0,2023-08-23,Full-Time,8.0
+EMP1320,Tanvi Rao,Student Service,Career Advisor,High School,49500.0,2023-09-08,Full-Time,6.0
+EMP1065,Rahul Gupta,Finance,Finance Manager,Bachelor's,92000.0,2022-07-13,Full-Time,14.0
+EMP1213,Isha Reddy,Human Resources,HR Generalist,High School,72000.0,2022-02-20,Full-Time,14.0
+EMP1035,Varun Patel,Academic Affairs,Academic Advisor,PhD,101000.0,2025-11-02,Full-Time,3.0
+EMP1277,Ananya Patel,Computer Science,Systems Lecturer,PhD,133500.0,2023-07-02,Full-Time,6.0
+EMP1064,Aarav Tiwari,Computer Science,Research Scientist,Bachelor's,73000.0,2026-08-07,Part-Time,9.0
+EMP1392,Divya Kapoor,Computer Science,Associate Professor,Bachelor's,102000.0,2022-07-18,Full-Time,13.0
+EMP1414,Pranav Verma,Academic Affairs,Program Coordinator,Master's,68500.0,2019-06-24,Part-Time,12.0
+EMP1328,Priya Rao,Academic Affairs,Curriculum Specialist,Master's,92500.0,2026-06-17,Full-Time,9.0
+EMP1279,Vidya Reddy,Engineering,Associate Professor,Master's,,2022-05-13,Full-Time,11.0
+EMP1229,Deepak Verma,Engineering,Lab Manager,Master's,116000.0,2025-11-14,Full-Time,5.0
+EMP1040,Sakshi Das,Student Services,Enrollment Coordinator,High School,47000.0,2019-09-18,Full-Time,7.0
+EMP1311,Kavya Mehta,Academic Affairs,Director of Curriculum,Master's,66500.0,2021-10-24,Part-Time,8.0
+EMP1174,Vikram Saxena,Finance,Financial Analyst,Bachelor's,94000.0,2022-12-04,Full-Time,9.0
+EMP1190,Yash Sharma,Finance,Budget Specialist,Bachelor's,85000.0,2025-06-23,Full-Time,10.0
+EMP1299,Vidya Das,Academic Affairs,Academic Advisor,High School,70500.0,2023-07-12,Full-Time,8.0
+EMP1055,Farhan Bose,Human Resources,HR Generalist,Master's,94500.0,2023-09-05,Full-Time,5.0
+EMP1140,Arjun Singh,Computer Science,Associate Professor,PhD,129500.0,2026-03-31,Full-Time,7.0
+EMP1017,Chirag Sinha,Finance,Budget Specialist,Bachelor's,72000.0,2023-11-24,Full-Time,4.0
+EMP1242,Bhavna Patel,Computer Science,Systems Lecturer,Master's,86000.0,2021-07-05,Part-Time,15.0
+EMP1262,Harsh Reddy,Finance,Budget Specialist,Bachelor's,58500.0,2021-09-19,Part-Time,5.0
+EMP1290,Arjun Desai,Student Services,Career Advisor,Bachelor's,77000.0,2023-04-01,Full-Time,11.0
+EMP1228,Lakshmi Nair,Academic Affairs,Registrar Officer,Master's,94000.0,2019-07-20,Full-Time,13.0
+EMP1354,Sakshi Kulkarni,Human Resources,Compensation Analyst,Bachelor's,85000.0,2024-05-10,Full-Time,11.0
+EMP1164,Aditi Bhat,Student Services,Student Support Specialist,High School,48500.0,2025-02-08,Contract,1.0
+EMP1251,Isha Rao,Computer Science,Research Scientist,Bachelor's,86000.0,2026-11-01,Full-Time,0.0
+EMP1396,Pooja Reddy,Academic Affairs,Curriculum Specialist,Master's,93500.0,2022-11-16,Full-Time,4.0
+EMP1235,Manish Patel,Human Resources,HR Manager,High School,63000.0,2024-05-11,Full-Time,7.0
+EMP1417,Lakshmi Nair,ENGG,Lab Manager,Master's,115000.0,2019-10-15,Contract,12.0
+EMP1413,Manish Iyer,Student Services,Enrollment Coordinator,PhD,"91,000",2026-09-22,Contract,10.0
+EMP1087,Aditi Verma,Computer Science,Research Scientist,Bachelor's,107000.0,2020-05-12,Full-Time,11.0
+EMP1152,Priya Saxena,Engineering,Project Lead,Bachelor's,103000.0,2023-07-10,Full-Time,10.0
+EMP1014,Vidya Reddy,Engineering,Senior Engineer,Master's,146000.0,2025-09-15,Full-Time,8.0
+EMP1268,Priya Joshi,Academic Affair,Registrar Officer,PhD,117500.0,2023-04-05,Full-Time,12.0
+EMP1157,Tanvi Bhat,Engineering,Associate Professor,PhD,121500.0,2023-12-05,Full-Time,3.0
